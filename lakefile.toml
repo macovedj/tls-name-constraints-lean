@@ -1,0 +1,10 @@
+name = "constraints"
+version = "0.1.0"
+defaultTargets = ["Constraints", "constraints-oracle"]
+
+[[lean_lib]]
+name = "Constraints"
+
+[[lean_exe]]
+name = "constraints-oracle"
+root = "Main"

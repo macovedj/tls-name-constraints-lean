@@ -1,0 +1,24 @@
+import Constraints.Proofs
+
+#print axioms Constraints.dnsWithin_iff_spec
+#print axioms Constraints.dnsWithin_lowerBytes
+#print axioms Constraints.dnsWithin_trans
+#print axioms Constraints.wildcardReaches_names_iff
+#print axioms Constraints.wildcardReaches_webpki_iff
+#print axioms Constraints.wildcardReaches_lowerBytes
+#print axioms Constraints.leading_dot_long_base_unreachable_names
+#print axioms Constraints.dnsWithin_wildcard_iff_forall_hostLike
+#print axioms Constraints.dnsWithin_wildcard_iff_forall_concrete
+#print axioms Constraints.wildcard_base_counterexample
+#print axioms Constraints.permittedAllows_wildcard_iff_forall_hostLike
+#print axioms Constraints.excluded_wildcard_names_iff_exists_raw
+#print axioms Constraints.excluded_wildcard_names_sound_hostLike
+#print axioms Constraints.excluded_wildcard_names_iff_exists_hostLike
+#print axioms Constraints.hostLike_iff_spec
+#print axioms Constraints.hostLike_expandWildcard
+#print axioms Constraints.nameWithinDns_eq_subtrees
+#print axioms Constraints.nameWithinDnsSubtrees_verdict_allPlain
+#print axioms Constraints.nameWithinDnsSubtrees_wildcard_ok_iff_forall_raw
+#print axioms Constraints.nameWithinDnsSubtrees_wildcard_sound_hostLike
+#print axioms Constraints.pathWithinDnsSubtrees_wildcard_ok_iff_forall_raw
+#print axioms Constraints.pathWithinDnsSubtrees_wildcard_sound_hostLike
